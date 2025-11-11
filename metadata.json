@@ -1,0 +1,5 @@
+{
+  "name": "Banglish to English Translator",
+  "description": "A simple and elegant web application that translates Banglish (a colloquial mix of Bengali and English) into proper, grammatically correct English using the Gemini API.",
+  "requestFramePermissions": []
+}
